@@ -1,0 +1,39 @@
+.section1 {
+    background-image: url(nubes.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.musica{
+    display: flex;
+    justify-content: space-between;
+}
+.trabajo{
+        text-align: center;
+}
+p{
+    font-size: 40px;
+
+.titulo h1{
+    width: 50%;
+
+}}
+.section2{
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+}
+
+.juegos {
+    display: block;
+}
+user agent stylesheet
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+.juegos div {
+    display: flex
+;
+}
+
